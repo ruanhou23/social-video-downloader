@@ -20,7 +20,13 @@ Cần Python 3.10+ và ffmpeg. yt-dlp sẽ tự cài/cập nhật qua pip khi ch
 
 Bấm đúp file chạy, trình duyệt mở `http://127.0.0.1:8765`:
 dán link, chọn chất lượng (tốt nhất/1080/720/480/360/chỉ tiếng), MP4 hoặc MP3,
-thư mục lưu, tuỳ chọn cả playlist, phụ đề, cookie trình duyệt. Bấm **Tải**.
+tuỳ chọn cả playlist, phụ đề, cookie trình duyệt. Bấm **Tải**.
+
+- **Chọn nơi lưu**: bấm 📁 Chọn thư mục (hộp chọn của hệ điều hành) hoặc dán đường dẫn;
+  app nhớ thư mục lần trước. Nút **Mở thư mục** mở nơi lưu trong Explorer/Finder.
+- **Thanh tiến trình thật**: phần trăm, tốc độ tải, thời gian còn lại, hàng đợi nhiều link.
+- **Tab Kết quả đã tải**: danh sách video đã tải kèm ảnh bìa, dung lượng, ngày tải;
+  bấm ▶ Xem để phát ngay trong trình duyệt, **Tải lại** theo link gốc, hoặc **Xoá**.
 
 ## Dùng dòng lệnh
 
