@@ -18,9 +18,10 @@ Cần Python 3.10+ và ffmpeg. yt-dlp sẽ tự cài/cập nhật qua pip khi ch
 
 ## Dùng giao diện web (dễ nhất)
 
-Bấm đúp file chạy, trình duyệt mở `http://127.0.0.1:8765`:
-dán link, chọn chất lượng (tốt nhất/1080/720/480/360/chỉ tiếng), MP4 hoặc MP3,
-tuỳ chọn cả playlist, phụ đề, cookie trình duyệt. Bấm **Tải**.
+Bấm đúp file chạy, trình duyệt mở `http://127.0.0.1:8765` với giao diện
+**Ken Downloader** nền tối hiện đại: dán link (tự nhận diện nền tảng), chọn
+chất lượng và định dạng bằng thẻ bấm, tuỳ chọn cả playlist, phụ đề, cookie
+trình duyệt. Bấm **Tải ngay**.
 
 - **Chọn nơi lưu**: bấm 📁 Chọn thư mục (hộp chọn của hệ điều hành) hoặc dán đường dẫn;
   app nhớ thư mục lần trước. Nút **Mở thư mục** mở nơi lưu trong Explorer/Finder.
